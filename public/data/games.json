@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:33:43.499Z",
+ "updatedAt": "2026-12-06T17:30:41.306Z",
  "broadcastsConfirmedThrough": "2026-11-30",
  "games": [
   {
@@ -7890,22 +7890,22 @@
   },
   {
    "id": "401937079",
-   "startsAt": "2026-12-08T05:00:00.000Z",
-   "timeConfirmed": false,
+   "startsAt": "2026-12-09T00:00:00.000Z",
+   "timeConfirmed": true,
    "status": "scheduled",
    "away": {
-    "abbreviation": "TBD",
-    "name": "A definir",
-    "shortName": "A definir",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tbd.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tbd.png"
+    "abbreviation": "BOS",
+    "name": "Boston Celtics",
+    "shortName": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/bos.png"
    },
    "home": {
-    "abbreviation": "TBD",
-    "name": "A definir",
-    "shortName": "A definir",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tbd.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tbd.png"
+    "abbreviation": "ATL",
+    "name": "Atlanta Hawks",
+    "shortName": "Hawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/atl.png"
    },
    "platforms": [
     "league-pass"
@@ -7913,22 +7913,22 @@
   },
   {
    "id": "401937080",
-   "startsAt": "2026-12-08T05:00:00.000Z",
-   "timeConfirmed": false,
+   "startsAt": "2026-12-09T02:30:00.000Z",
+   "timeConfirmed": true,
    "status": "scheduled",
    "away": {
-    "abbreviation": "TBD",
-    "name": "A definir",
-    "shortName": "A definir",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tbd.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tbd.png"
+    "abbreviation": "SA",
+    "name": "San Antonio Spurs",
+    "shortName": "Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/sa.png"
    },
    "home": {
-    "abbreviation": "TBD",
-    "name": "A definir",
-    "shortName": "A definir",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tbd.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tbd.png"
+    "abbreviation": "MEM",
+    "name": "Memphis Grizzlies",
+    "shortName": "Grizzlies",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mem.png"
    },
    "platforms": [
     "league-pass"
@@ -8004,6 +8004,29 @@
    ]
   },
   {
+   "id": "401938680",
+   "startsAt": "2026-12-11T00:00:00.000Z",
+   "timeConfirmed": true,
+   "status": "scheduled",
+   "away": {
+    "abbreviation": "DET",
+    "name": "Detroit Pistons",
+    "shortName": "Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/det.png"
+   },
+   "home": {
+    "abbreviation": "PHI",
+    "name": "Philadelphia 76ers",
+    "shortName": "76ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/phi.png"
+   },
+   "platforms": [
+    "league-pass"
+   ]
+  },
+  {
    "id": "401937110",
    "startsAt": "2026-12-11T00:30:00.000Z",
    "timeConfirmed": true,
@@ -8067,6 +8090,29 @@
     "shortName": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
     "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mil.png"
+   },
+   "platforms": [
+    "league-pass"
+   ]
+  },
+  {
+   "id": "401938765",
+   "startsAt": "2026-12-11T01:00:00.000Z",
+   "timeConfirmed": true,
+   "status": "scheduled",
+   "away": {
+    "abbreviation": "POR",
+    "name": "Portland Trail Blazers",
+    "shortName": "Trail Blazers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/por.png"
+   },
+   "home": {
+    "abbreviation": "DAL",
+    "name": "Dallas Mavericks",
+    "shortName": "Mavericks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/dal.png"
    },
    "platforms": [
     "league-pass"
