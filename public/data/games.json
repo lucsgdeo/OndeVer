@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:06:38.788Z",
+ "updatedAt": "2026-12-12T01:57:46.643Z",
  "broadcastsConfirmedThrough": "2026-11-30",
  "games": [
   {
@@ -9269,29 +9269,6 @@
    ]
   },
   {
-   "id": "401910134",
-   "startsAt": "2026-12-19T00:00:00.000Z",
-   "timeConfirmed": true,
-   "status": "scheduled",
-   "away": {
-    "abbreviation": "LAC",
-    "name": "LA Clippers",
-    "shortName": "Clippers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/lac.png"
-   },
-   "home": {
-    "abbreviation": "MIA",
-    "name": "Miami Heat",
-    "shortName": "Heat",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mia.png"
-   },
-   "platforms": [
-    "league-pass"
-   ]
-  },
-  {
    "id": "401910135",
    "startsAt": "2026-12-19T00:00:00.000Z",
    "timeConfirmed": true,
@@ -9309,6 +9286,29 @@
     "shortName": "Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
     "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/wsh.png"
+   },
+   "platforms": [
+    "league-pass"
+   ]
+  },
+  {
+   "id": "401910139",
+   "startsAt": "2026-12-19T00:00:00.000Z",
+   "timeConfirmed": true,
+   "status": "scheduled",
+   "away": {
+    "abbreviation": "GS",
+    "name": "Golden State Warriors",
+    "shortName": "Warriors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/gs.png"
+   },
+   "home": {
+    "abbreviation": "TOR",
+    "name": "Toronto Raptors",
+    "shortName": "Raptors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tor.png"
    },
    "platforms": [
     "league-pass"
@@ -9384,23 +9384,23 @@
    ]
   },
   {
-   "id": "401910139",
-   "startsAt": "2026-12-19T00:30:00.000Z",
+   "id": "401910134",
+   "startsAt": "2026-12-19T01:00:00.000Z",
    "timeConfirmed": true,
    "status": "scheduled",
    "away": {
-    "abbreviation": "GS",
-    "name": "Golden State Warriors",
-    "shortName": "Warriors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/gs.png"
+    "abbreviation": "LAC",
+    "name": "LA Clippers",
+    "shortName": "Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/lac.png"
    },
    "home": {
-    "abbreviation": "TOR",
-    "name": "Toronto Raptors",
-    "shortName": "Raptors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/tor.png"
+    "abbreviation": "MIA",
+    "name": "Miami Heat",
+    "shortName": "Heat",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mia.png"
    },
    "platforms": [
     "league-pass"
